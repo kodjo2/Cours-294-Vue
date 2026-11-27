@@ -1,5 +1,5 @@
 <template>
-  <article class="recipe-card">
+  <RouterLink :to="`/recettes/${recipe.id}`" class="recipe-card">
     <div class="recipe-image">
       {{ recipe.emoji }}
     </div>
@@ -13,7 +13,7 @@
         </span>
       </div>
     </div>
-  </article>
+  </RouterLink>
 </template>
 <script setup>
 defineProps({
@@ -31,6 +31,8 @@ defineProps({
   overflow: hidden;
   box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
   transition: transform 0.2s;
+  color: inherit;
+  text-decoration: none;
 }
 .recipe-card:hover {
   transform: translateY(-5px);

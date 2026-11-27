@@ -8,7 +8,7 @@ defineProps({
 });
 </script>
 <template>
-  <section class="recipes">
+  <section id="recettes" class="recipes">
     <div class="section-title">
       <h2>Mes recettes</h2>
       <p>{{ recipes.length }} recettes disponibles</p>

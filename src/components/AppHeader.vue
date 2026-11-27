@@ -1,9 +1,9 @@
 <template>
   <header class="header">
-    <div class="logo">�� CookBook</div>
+    <div class="logo">🍴 CookBook</div>
     <nav>
-      <a href="#">Accueil</a>
-      <a href="#">Mes recettes</a>
+      <RouterLink to="/">Accueil</RouterLink>
+      <RouterLink to="/#recettes">Mes recettes</RouterLink>
     </nav>
   </header>
 </template>
